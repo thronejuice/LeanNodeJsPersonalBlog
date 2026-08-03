@@ -1,0 +1,35 @@
+<%- include('../partials/header') %>
+
+<section class="hero-section">
+  <h1>Welcome to <span class="gradient-text">My Personal Blog</span></h1>
+  <p class="hero-subtitle">Thoughts, articles, and technical posts written by me.</p>
+</section>
+
+<section class="articles-section">
+  <h2>Latest Articles</h2>
+
+  <% if (articles.length === 0) { %>
+    <div class="empty-state">
+      <p>No articles published yet. Check back soon!</p>
+    </div>
+  <% } else { %>
+    <div class="articles-grid">
+      <% articles.forEach(article => { %>
+        <article class="article-card">
+          <div class="article-card-header">
+            <time class="article-date"><%= article.date %></time>
+            <h3 class="article-card-title">
+              <a href="/article/<%= article.id %>"><%= article.title %></a>
+            </h3>
+          </div>
+          <p class="article-card-snippet">
+            <%= article.content.length > 160 ? article.content.substring(0, 160) + '...' : article.content %>
+          </p>
+          <a href="/article/<%= article.id %>" class="read-more-link">Read Full Article &rarr;</a>
+        </article>
+      <% }); %>
+    </div>
+  <% } %>
+</section>
+
+<%- include('../partials/footer') %>

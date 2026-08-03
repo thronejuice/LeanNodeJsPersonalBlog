@@ -1,0 +1,18 @@
+<%- include('../partials/header') %>
+
+<article class="full-article">
+  <div class="article-meta">
+    <a href="/" class="back-link">&larr; Back to Articles</a>
+    <time class="article-publish-date">Published on <%= article.date %></time>
+  </div>
+
+  <h1 class="article-full-title"><%= article.title %></h1>
+
+  <div class="article-content">
+    <% article.content.split('\n\n').forEach(paragraph => { %>
+      <p><%= paragraph %></p>
+    <% }); %>
+  </div>
+</article>
+
+<%- include('../partials/footer') %>

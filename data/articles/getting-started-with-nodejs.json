@@ -1,0 +1,6 @@
+{
+  "id": "getting-started-with-nodejs",
+  "title": "Getting Started with Node.js & Server-Side Rendering",
+  "content": "Server-side rendering (SSR) is a technique where web pages are generated on the server for each request, rather than in the browser. Using templating tools like EJS makes rendering clean, readable HTML straightforward and SEO-friendly.",
+  "date": "2026-08-03"
+}

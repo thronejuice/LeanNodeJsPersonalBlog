@@ -1,0 +1,6 @@
+{
+  "id": "welcome-to-my-blog",
+  "title": "Welcome to My Personal Blog!",
+  "content": "Hello everyone! Welcome to my personal blog. Here, I'll be sharing articles on technology, software development, web application design, and my personal learning journey.\n\nThis entire blog is powered by Node.js, Express, and EJS, storing articles as simple JSON files on the local filesystem.",
+  "date": "2026-08-01"
+}
